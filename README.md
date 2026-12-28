@@ -1,10 +1,4 @@
-<img width="1060" height="180" alt="nyan_github" src="https://github.com/user-attachments/assets/8a417ae2-6be8-428d-a043-fea03fc4028e" />
-
-
-
-
-
-
+<img src="https://raw.githubusercontent.com/IWasGivenRest/IWasGivenRest/main/header.svg" width="100%" alt="Sleek Hero">
 
 
 
@@ -36,6 +30,10 @@
 ![Linux](https://img.shields.io/badge/Linux-%23FCC624.svg?style=for-the-badge&logo=linux&logoColor=black)
 ![Podman](https://img.shields.io/badge/Podman-%23892CA0.svg?style=for-the-badge&logo=podman&logoColor=white)
 ![Godot Engine](https://img.shields.io/badge/godotengine-%23478CBF.svg?style=for-the-badge&logo=godotengine&logoColor=white)
+
+
+<img src="https://ryme.md/api/render/sleek-github-stats?u=IWasGivenRest&bg=0d0d10&fg=f7f7fb&accent=26a269&muted=a5a5b3" width="100%" alt="Sleek GitHub">
+
 
 # Education
 
