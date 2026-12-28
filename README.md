@@ -10,6 +10,12 @@
 
 # About Me
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IWasGivenRest/IWasGivenRest/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/IWasGivenRest/IWasGivenRest/output/github-snake.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake.svg" />
+</picture>
+
 **Game Developer | Front End Developer**
 
 - I'm a aspiring Game Developer or Front End Developer (I haven't fully decided but exploring both) and I started to learn computer programming in August 2026. Currently learning Python and messing around with tkinter and simple beginner projects.
@@ -56,9 +62,5 @@
 
 ![Protonmail](https://img.shields.io/badge/ProtonMail-%238B89CC.svg?style=for-the-badge&logo=protonmail&logoColor=white)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IWasGivenRest/IWasGivenRest/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/IWasGivenRest/IWasGivenRest/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake.svg" />
-</picture>
+
 
