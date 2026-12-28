@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/IWasGivenRest/IWasGivenRest/main/header.svg" width="100%" alt="Sleek Hero">
+<img src="https://raw.githubusercontent.com/IWasGivenRest/IWasGivenRest/main/about.svg" width="100%" alt="Sleek About">
 
 
 
@@ -31,7 +31,7 @@
 ![Podman](https://img.shields.io/badge/Podman-%23892CA0.svg?style=for-the-badge&logo=podman&logoColor=white)
 ![Godot Engine](https://img.shields.io/badge/godotengine-%23478CBF.svg?style=for-the-badge&logo=godotengine&logoColor=white)
 
-
+<br/>
 <img src="https://ryme.md/api/render/sleek-github-stats?u=IWasGivenRest&bg=0d0d10&fg=f7f7fb&accent=26a269&muted=a5a5b3" width="100%" alt="Sleek GitHub">
 
 
@@ -62,3 +62,9 @@
 
 
 
+
+<br/>
+
+
+
+<img src="https://raw.githubusercontent.com/IWasGivenRest/IWasGivenRest/main/footer.svg" width="100%" alt="Sleek Wave">
