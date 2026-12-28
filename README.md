@@ -10,7 +10,7 @@ Game Developer | Front End Developer
 
 # Core Expertise
 
-![Static Badge](https://img.shields.io/badge/Python-white?style=for-the-badge&logo=python&logoColor=%234B8BBE&color=white)
+![Python](https://img.shields.io/badge/python-%233670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54)
 
 # Education
 
