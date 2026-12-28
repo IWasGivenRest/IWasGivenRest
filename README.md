@@ -16,7 +16,7 @@
 - Whether it's making a game or making a website, my core passion for both of these fields lies in making something I am proud of. That's where I find the most enjoyment.
 - I know a little bit of Lua, but, most of my time has been spent practicing Python.
 - I'm always open to exciting opportunities, collaborations and challenging projects.
-- Looking forward to any oppurtunities given and am eager to learn from anybody who would be willing to mentor or include me in a project.
+- Looking forward to any oppurtunities I am given and I'm eager to learn from anybody who would be willing to mentor or include me in a project.
 
 # Core Expertise
 
