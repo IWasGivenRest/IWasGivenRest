@@ -10,12 +10,6 @@
 
 # About Me
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IWasGivenRest/IWasGivenRest/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/IWasGivenRest/IWasGivenRest/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake.svg" />
-</picture>
-
 **Game Developer | Front End Developer**
 
 - I'm a aspiring Game Developer or Front End Developer (I haven't fully decided but exploring both) and I started to learn computer programming in August 2026. Currently learning Python and messing around with tkinter and simple beginner projects.
@@ -23,6 +17,12 @@
 - I know a little bit of Lua, but, most of my time has been spent practicing Python.
 - I'm always open to exciting opportunities, collaborations and challenging projects.
 - Looking forward to any oppurtunities I am given and I'm eager to learn from anybody who would be willing to mentor or include me in a project.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IWasGivenRest/IWasGivenRest/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/IWasGivenRest/IWasGivenRest/output/github-snake.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake.svg" />
+</picture>
 
 # Core Expertise
 
