@@ -1,3 +1,13 @@
+<img width="1060" height="180" alt="nyan_github" src="https://github.com/user-attachments/assets/8a417ae2-6be8-428d-a043-fea03fc4028e" />
+
+
+
+
+
+
+
+
+
 # About Me
 
 Game Developer | Front End Developer
