@@ -40,9 +40,8 @@
 
 - Python and its many modules
 - Artificial intelligence applications (Running them locally)
-- Soon: HTML, CSS, Javascript
 
-# Want to Explore in the Future
+# Plans For The Future
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/css-%23663399.svg?style=for-the-badge&logo=css&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
@@ -52,6 +51,6 @@
 - Explore my repositories to see projects and scripts I have been working on or just practicing coding.
 - Have an opportunity or a project in mind and I didn't scare you away already? Hit me up!
 
-Email
+Email ![Protonmail](https://img.shields.io/badge/ProtonMail-%238B89CC.svg?style=for-the-badge&logo=protonmail&logoColor=white)
 
 - Feel free to reach out. It would be an honor to speak with any of you wonderful devs out there :grin:
