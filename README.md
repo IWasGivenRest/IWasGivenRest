@@ -10,7 +10,7 @@
 
 # About Me
 
-Game Developer | Front End Developer
+**Game Developer | Front End Developer**
 
 - I'm a aspiring Game Developer or Front End Developer (I haven't fully decided but exploring both) and I started learning in August 2026. Currently learning Python and messing around with tkinter and simple beginner projects.
 - Whether it's making a game or making a website, my core passion for both of these fields lies in making something I am proud of. That's where I find the most enjoyment.
