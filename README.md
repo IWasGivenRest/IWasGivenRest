@@ -49,8 +49,10 @@
 # Featured Projects
 
 - Explore my repositories to see projects and scripts I have been working on or just practicing coding.
+
+# Contact
+
 - Have an opportunity or a project in mind and I didn't scare you away already? Hit me up!
 
-Email ![Protonmail](https://img.shields.io/badge/ProtonMail-%238B89CC.svg?style=for-the-badge&logo=protonmail&logoColor=white)
+![Protonmail](https://img.shields.io/badge/ProtonMail-%238B89CC.svg?style=for-the-badge&logo=protonmail&logoColor=white)
 
-- Feel free to reach out. It would be an honor to speak with any of you wonderful devs out there :grin:
