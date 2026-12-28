@@ -10,7 +10,14 @@ Game Developer | Front End Developer
 
 # Core Expertise
 
+## Programming Languages
 ![Python](https://img.shields.io/badge/python-%233670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54)
+
+Tools & Infrastructure
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-%23FCC624.svg?style=for-the-badge&logo=linux&logoColor=black)
+![Podman](https://img.shields.io/badge/Podman-%23892CA0.svg?style=for-the-badge&logo=podman&logoColor=white)
 
 # Education
 
@@ -22,7 +29,12 @@ Game Developer | Front End Developer
 - Python and its many modules
 - Artificial intelligence applications (Running them locally)
 - Soon: HTML, CSS, Javascript
-    
+
+# Want to Explore in the Future
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/css-%23663399.svg?style=for-the-badge&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+
 # Featured Projects
 
 - Explore my repositories to see projects and scripts I have been working on or just practicing coding.
