@@ -59,7 +59,7 @@
 
 - Have an opportunity or a project in mind and I didn't scare you away already? Hit me up!
 
-![Protonmail](https://img.shields.io/badge/ProtonMail-%238B89CC.svg?style=for-the-badge&logo=protonmail&logoColor=white)
+[![Protonmail](https://img.shields.io/badge/ProtonMail-%238B89CC.svg?style=for-the-badge&logo=protonmail&logoColor=white)](mailto:IWasGivenRest@proton.me)
 
 
 
