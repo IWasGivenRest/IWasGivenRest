@@ -8,7 +8,7 @@
 
 - I'm an aspiring self-taught Application Developer; began learning computer programming in August 2026. Currently learning Python and messing around with PySide6 and simple beginner projects.
 - I am also interested in Game Development and Front End Development.
-- I know a little bit of Lua, but, most of my time has been spent practicing Python.
+- I know a little bit of Lua, however, most of my time has been spent practicing Python.
 - My core passion is to make something I am proud of. That's where I find the most enjoyment.
 - Looking forward to any oppurtunities I am given and I'm eager to learn from anybody who would be willing to mentor and include me in a project.
 
