@@ -6,7 +6,7 @@
 
 **Game Developer | Front End Developer | Application Developer**
 
-- I'm a aspiring Game Developer, Front End Developer, or Application Developer (I haven't fully decided but exploring these 3) and I started to learn computer programming in August 2026. Currently learning Python and messing around with tkinter and simple beginner projects.
+- I'm a aspiring Game Developer, Front End Developer, or Application Developer (I haven't fully decided but exploring these 3) and I started to learn computer programming in August 2026. Currently learning Python and messing around with PySide6 and simple beginner projects.
 - Whether it's making a game or making a website, my core passion for both of these fields lies in making something I am proud of. That's where I find the most enjoyment.
 - I know a little bit of Lua, but, most of my time has been spent practicing Python.
 - I'm always open to exciting opportunities, collaborations and challenging projects.
@@ -44,6 +44,7 @@
 
 - Python and its many modules
 - Artificial intelligence applications (Running them locally)
+- PySide6
 
 # Plans For The Future
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
