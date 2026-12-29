@@ -4,13 +4,13 @@
 
 # About Me
 
-**Game Developer | Front End Developer | Application Developer**
+**Application Developer**
 
-- I'm a aspiring Game Developer, Front End Developer, or Application Developer (I haven't fully decided but exploring these 3) and I started to learn computer programming in August 2026. Currently learning Python and messing around with PySide6 and simple beginner projects.
-- Whether it's making a game or making a website, my core passion for both of these fields lies in making something I am proud of. That's where I find the most enjoyment.
+- I'm an aspiring self taught Application Developer and I started to learn computer programming in August 2026. Currently learning Python and messing around with PySide6 and simple beginner projects.
+- I am also interested in Game Developmenet and Front End Development.
+- My core passion is to make something I am proud of. That's where I find the most enjoyment.
 - I know a little bit of Lua, but, most of my time has been spent practicing Python.
-- I'm always open to exciting opportunities, collaborations and challenging projects.
-- Looking forward to any oppurtunities I am given and I'm eager to learn from anybody who would be willing to mentor or include me in a project.
+- Looking forward to any oppurtunities I am given and I'm eager to learn from anybody who would be willing to mentor and include me in a project.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IWasGivenRest/IWasGivenRest/output/github-snake-dark.svg" />
@@ -33,12 +33,6 @@
 
 <br/>
 <img src="https://ryme.md/api/render/sleek-github-stats?u=IWasGivenRest&bg=0d0d10&fg=f7f7fb&accent=26a269&muted=a5a5b3" width="100%" alt="Sleek GitHub">
-
-
-# Education
-
-- Graduated High school (Duh)
-- Randomly have a 1 year diploma in Biotechnology
 
 # Currently Exploring
 
